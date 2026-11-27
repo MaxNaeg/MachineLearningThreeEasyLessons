@@ -9,6 +9,7 @@ logo: logo.png
 # See https://jupyterbook.org/content/execute.html
 execute:
   execute_notebooks: force
+  timeout: -1  # no per-cell time limit (training cells take longer than the 30 s default)
 
 # Define the name of the latex output file for PDF builds
 latex:
